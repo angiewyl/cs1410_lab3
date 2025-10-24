@@ -1,0 +1,23 @@
+0.7
+2020.2
+Oct 14 2022
+05:07:14
+/home/angie_wong/cs1410_lab/lab3/lab3_server/CS1410_lab3.sim/sim_1/behav/xsim/glbl.v,1665704903,verilog,,,,glbl,,uvm,,,,,,
+/home/angie_wong/cs1410_lab/lab3/lab3_server/OK_library/okBTPipeIn.v,1761263631,verilog,,/home/angie_wong/cs1410_lab/lab3/lab3_server/OK_library/okBTPipeOut.v,,okBTPipeIn,,uvm,../../../../source,,,,,
+/home/angie_wong/cs1410_lab/lab3/lab3_server/OK_library/okBTPipeOut.v,1761263631,verilog,,/home/angie_wong/cs1410_lab/lab3/lab3_server/OK_library/okCoreHarness.v,,okBTPipeOut,,uvm,../../../../source,,,,,
+/home/angie_wong/cs1410_lab/lab3/lab3_server/OK_library/okCoreHarness.v,1761263631,verilog,,/home/angie_wong/cs1410_lab/lab3/lab3_server/OK_library/okLibrary.v,,fifo_generator_v13_2_0;okCore;okCoreHarness;ok_tfifo;xpm_cdc_async_rst,,uvm,../../../../source,,,,,
+/home/angie_wong/cs1410_lab/lab3/lab3_server/OK_library/okLibrary.v,1761263631,verilog,,/home/angie_wong/cs1410_lab/lab3/lab3_server/OK_library/okPipeIn.v,,okHost;okWireOR,,uvm,../../../../source,,,,,
+/home/angie_wong/cs1410_lab/lab3/lab3_server/OK_library/okLibrary.vhd,1761263631,vhdl,,,,frontpanel;okhost;okwireor,,,,,,,,
+/home/angie_wong/cs1410_lab/lab3/lab3_server/OK_library/okPipeIn.v,1761263631,verilog,,/home/angie_wong/cs1410_lab/lab3/lab3_server/OK_library/okPipeOut.v,,okPipeIn,,uvm,../../../../source,,,,,
+/home/angie_wong/cs1410_lab/lab3/lab3_server/OK_library/okPipeOut.v,1761263631,verilog,,/home/angie_wong/cs1410_lab/lab3/lab3_server/OK_library/okRegisterBridge.v,,okPipeOut,,uvm,../../../../source,,,,,
+/home/angie_wong/cs1410_lab/lab3/lab3_server/OK_library/okRegisterBridge.v,1761263631,verilog,,/home/angie_wong/cs1410_lab/lab3/lab3_server/OK_library/okTriggerIn.v,,okRegisterBridge,,uvm,../../../../source,,,,,
+/home/angie_wong/cs1410_lab/lab3/lab3_server/OK_library/okTriggerIn.v,1761263631,verilog,,/home/angie_wong/cs1410_lab/lab3/lab3_server/OK_library/okTriggerOut.v,,okTriggerIn,,uvm,../../../../source,,,,,
+/home/angie_wong/cs1410_lab/lab3/lab3_server/OK_library/okTriggerOut.v,1761263631,verilog,,/home/angie_wong/cs1410_lab/lab3/lab3_server/OK_library/okWireIn.v,,okTriggerOut,,uvm,../../../../source,,,,,
+/home/angie_wong/cs1410_lab/lab3/lab3_server/OK_library/okWireIn.v,1761263631,verilog,,/home/angie_wong/cs1410_lab/lab3/lab3_server/OK_library/okWireOut.v,,okWireIn,,uvm,../../../../source,,,,,
+/home/angie_wong/cs1410_lab/lab3/lab3_server/OK_library/okWireOut.v,1761263631,verilog,,,,okWireOut,,uvm,../../../../source,,,,,
+/home/angie_wong/cs1410_lab/lab3/lab3_server/source/clk_divider.sv,1761263631,systemVerilog,,/home/angie_wong/cs1410_lab/lab3/lab3_server/source/timer.sv,,clk_divider,,uvm,../../../../source,,,,,
+/home/angie_wong/cs1410_lab/lab3/lab3_server/source/timer.sv,1761295069,systemVerilog,,/home/angie_wong/cs1410_lab/lab3/lab3_server/source/tlc.sv,,timer,,uvm,../../../../source,,,,,
+/home/angie_wong/cs1410_lab/lab3/lab3_server/source/tlc.sv,1761277485,systemVerilog,,/home/angie_wong/cs1410_lab/lab3/lab3_server/tb/tlc_tb.sv,/home/angie_wong/cs1410_lab/lab3/lab3_server/source/tlc.svh,tlc,,uvm,../../../../source,,,,,
+/home/angie_wong/cs1410_lab/lab3/lab3_server/source/tlc.svh,1761263631,verilog,,,,,,,,,,,,
+/home/angie_wong/cs1410_lab/lab3/lab3_server/source/tlc_top.sv,1761263631,systemVerilog,,,,tlc_top,,uvm,../../../../source,,,,,
+/home/angie_wong/cs1410_lab/lab3/lab3_server/tb/tlc_tb.sv,1761293452,systemVerilog,,,/home/angie_wong/cs1410_lab/lab3/lab3_server/source/tlc.svh,tlc_tb,,uvm,../../../../source,,,,,
